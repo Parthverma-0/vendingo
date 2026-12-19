@@ -11,11 +11,12 @@ export default function Logo({
     <span className={`flex items-center gap-2.5 ${className}`}>
       <span className="grid h-9 w-9 place-items-center overflow-hidden rounded-lg border border-ink/10 bg-white">
         <Image
-          src="/vendingo_logo.png"
+          src="/vendingo_mark.png"
           alt=""
-          width={26}
-          height={25}
-          className="h-[25px] w-[26px] object-contain"
+          width={30}
+          height={30}
+          priority
+          className="h-[30px] w-[30px] object-contain"
         />
       </span>
       <span

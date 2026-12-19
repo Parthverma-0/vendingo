@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
   },
-  metadataBase: new URL("https://vendingo.in"),
+  metadataBase: new URL("https://www.vendingo.in"),
 };
 
 export default function RootLayout({
@@ -55,6 +55,19 @@ export default function RootLayout({
       className={`${inter.variable} ${grotesk.variable} ${mono.variable}`}
     >
       <body className="bg-paper font-sans text-ink antialiased">
+        {/* Tells Google which image is the company logo */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "Vendingo",
+              url: "https://www.vendingo.in",
+              logo: "https://www.vendingo.in/vendingo_mark.png",
+            }),
+          }}
+        />
         {children}
         <Analytics />
       </body>
